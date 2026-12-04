@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/Programming-Resources](https://github.com/MarshMeadow/Programming-Resources)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # Programming-Resources
 
 Learn Python, Rust, Go, C#, Java, C++, JavaScript, Kotlin, and more.
